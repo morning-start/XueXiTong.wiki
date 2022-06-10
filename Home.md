@@ -1,1 +1,26 @@
-Welcome to the XueXiTong wiki!
+# 学习通助手
+
+**这个程序会通过部署云函数的方式帮助你更好使用学习通**
+
+## 功能
+1. 支持签到方式支持：普通，图片，手势，定位
+2. 支持查询作业、考试的信息（暂不支持云函数）
+   - 作业：课程 作业 剩余时间
+   - 考试：考试 剩余时间
+3. 支持发送签到结果：
+   - 邮件
+   - sever酱
+   - 钉钉机器人（自定义机器人）
+4. 支持部署到云函数（兼容所有云函数）
+
+## 安装
+
+- conf.py 配置文件
+- index.py 主程序
+- auto_send.py 发送消息
+- auto_sign.py 自动签到
+- auto_note.py 查询作业等
+
+## 云函数部署
+
+[腾讯云函数](https://github.com/morning-start/XueXiTong/wiki/%E8%85%BE%E8%AE%AF%E4%BA%91%E5%87%BD%E6%95%B0)
